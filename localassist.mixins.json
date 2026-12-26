@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.carmine.localassist.client.module",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "movement.MovementExtras$FallDamageMixin",
+    "movement.MovementExtras$StepMixin",
+    "movement.MovementExtras$GroundPacketMixin",
+    "movement.MovementExtras$SafeWalkMixin",
+    "utility.FreecamPositionMixin",
+    "utility.XRayBlockStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

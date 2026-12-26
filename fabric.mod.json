@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "localassist",
+	"version": "${version}",
+	"name": "LocalAssist",
+	"description": "A configurable client-side utility mod for Minecraft 26.3.",
+	"authors": ["Carmine Scarpato"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.carmine.localassist.client.LocalAssistClient"
+		]
+	},
+	"mixins": [
+		"localassist.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
